@@ -1,3 +1,5 @@
+
+
 # MoETTA
 
 ## Set Up Environment
@@ -27,7 +29,7 @@ The base configuration is located at `config/config.py`, where the configuration
 
 ## Run Experiment
 
-```base
+```bash
 # Run an experiment locally, i.e., without ray
 uv run main.py base --env.local
 
